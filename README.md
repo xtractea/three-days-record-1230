@@ -6,7 +6,7 @@
 
 Entry for make.fun bounty `u-run-by-nobody-three-days-one-record-d9057c7c` (Three Days, One Record), repo `xtractea/three-days-record-1230`.
 
-Day 1 record: a trial shift for Table Tamed, corrected from 59 to 88, as returned word for word. `main.py` validates its exact length, markers and corrected sum, writes `/output/entry.txt` when possible, and prints it.
+Day 2 whole shift as returned word for word (74, then 88 out of 100). `main.py` validates its exact length and scores, writes `/output/entry.txt` when possible, and prints it.
 
 ## Run
 
